@@ -1,0 +1,245 @@
+[
+  {
+    "title": "Pythagorean theorem",
+    "summary": "In a right triangle, the square on the hypotenuse equals the sum of the squares on the legs."
+  },
+  {
+    "title": "Brouwer fixed-point theorem",
+    "summary": "Every continuous map from a closed ball to itself has a fixed point."
+  },
+  {
+    "title": "Borsuk–Ulam theorem",
+    "summary": "A continuous map from the n-sphere to n-dimensional space identifies some pair of antipodal points."
+  },
+  {
+    "title": "Hairy ball theorem",
+    "summary": "An even-dimensional sphere has no nowhere-vanishing continuous tangent vector field."
+  },
+  {
+    "title": "Jordan curve theorem",
+    "summary": "A simple closed curve divides the plane into exactly two regions."
+  },
+  {
+    "title": "Tychonoff's theorem",
+    "summary": "Any product of compact topological spaces is compact."
+  },
+  {
+    "title": "Urysohn's lemma",
+    "summary": "Disjoint closed sets in a normal space can be separated by a continuous function."
+  },
+  {
+    "title": "Tietze extension theorem",
+    "summary": "A continuous real function on a closed subset of a normal space extends to the whole space."
+  },
+  {
+    "title": "Baire category theorem",
+    "summary": "In a complete metric space, a countable intersection of dense open sets is dense."
+  },
+  {
+    "title": "Seifert–Van Kampen theorem",
+    "summary": "The fundamental group of a space can be assembled from those of overlapping open pieces."
+  },
+  {
+    "title": "Hurewicz theorem",
+    "summary": "The first nonvanishing homotopy and homology groups of a simply connected space agree."
+  },
+  {
+    "title": "Poincaré duality",
+    "summary": "Complementary homology and cohomology groups of a closed oriented manifold are isomorphic."
+  },
+  {
+    "title": "Gauss–Bonnet theorem",
+    "summary": "The total curvature of a closed surface is 2π times its Euler characteristic."
+  },
+  {
+    "title": "Theorema Egregium",
+    "summary": "Gaussian curvature depends only on distances measured within the surface."
+  },
+  {
+    "title": "Generalized Stokes theorem",
+    "summary": "The integral of a form over a boundary equals the integral of its derivative over the interior."
+  },
+  {
+    "title": "Whitney embedding theorem",
+    "summary": "Every smooth n-manifold embeds smoothly in 2n-dimensional Euclidean space, for positive n."
+  },
+  {
+    "title": "Sard's theorem",
+    "summary": "The critical values of a sufficiently smooth map form a set of measure zero."
+  },
+  {
+    "title": "Hopf–Rinow theorem",
+    "summary": "For a connected Riemannian manifold, metric and geodesic completeness are equivalent."
+  },
+  {
+    "title": "Uniformization theorem",
+    "summary": "Every simply connected Riemann surface is conformally the disk, the plane or the sphere."
+  },
+  {
+    "title": "Poincaré conjecture",
+    "summary": "Every closed, simply connected 3-manifold is homeomorphic to the 3-sphere."
+  },
+  {
+    "title": "Myers's theorem",
+    "summary": "A complete Riemannian manifold with Ricci curvature bounded below by a positive constant is compact."
+  },
+  {
+    "title": "De Rham theorem",
+    "summary": "The de Rham cohomology of a smooth manifold is isomorphic to its real singular cohomology."
+  },
+  {
+    "title": "Atiyah–Singer index theorem",
+    "summary": "The analytical index of an elliptic operator on a closed manifold equals its topological index."
+  },
+  {
+    "title": "Riemann–Roch theorem",
+    "summary": "The dimension of a space of meromorphic functions with prescribed poles is linked to degree and genus."
+  },
+  {
+    "title": "Bézout's theorem",
+    "summary": "Plane projective curves without common components meet in as many points as the product of their degrees, with multiplicity."
+  },
+  {
+    "title": "Urysohn's metrization theorem",
+    "summary": "Every second-countable regular Hausdorff space is metrizable."
+  },
+  {
+    "title": "Surface (topology)",
+    "name": "Classification of closed surfaces",
+    "summary": "Every closed connected surface is a sphere, a sum of tori or a sum of projective planes."
+  },
+  {
+    "title": "Nash embedding theorems",
+    "summary": "Every Riemannian manifold embeds isometrically in some Euclidean space."
+  },
+  {
+    "title": "Morse theory",
+    "name": "Morse lemma",
+    "summary": "Near a nondegenerate critical point, a smooth function is quadratic in suitable coordinates."
+  },
+  {
+    "title": "Riemann–Hurwitz formula",
+    "summary": "The Euler characteristics of a ramified cover and its base are related through the ramification."
+  },
+  {
+    "title": "Hilbert's third problem",
+    "name": "Dehn's solution of Hilbert's third problem",
+    "summary": "Polyhedra of equal volume need not be cut into finitely many pieces and reassembled into each other."
+  },
+  {
+    "title": "Darboux's theorem",
+    "summary": "All symplectic manifolds of the same dimension look alike locally."
+  },
+  {
+    "title": "Frobenius theorem (differential topology)",
+    "summary": "A smooth constant-rank distribution is integrable exactly when it is closed under Lie brackets."
+  },
+  {
+    "title": "Gauss–Codazzi equations",
+    "summary": "Curvature and the second fundamental form of a submanifold satisfy compatibility equations."
+  },
+  {
+    "title": "Bonnet theorem",
+    "summary": "First and second fundamental forms satisfying compatibility locally determine a surface, up to rigid motion."
+  },
+  {
+    "title": "Lefschetz fixed-point theorem",
+    "summary": "A self-map of a compact triangulable space with nonzero Lefschetz number has a fixed point."
+  },
+  {
+    "title": "Mayer–Vietoris sequence",
+    "summary": "A long exact sequence computes the homology of a space from two overlapping pieces."
+  },
+  {
+    "title": "Künneth theorem",
+    "summary": "The homology of a product is determined by the homology of its factors."
+  },
+  {
+    "title": "Universal coefficient theorem",
+    "summary": "Integral homology determines homology and cohomology with any coefficients."
+  },
+  {
+    "title": "Whitehead theorem",
+    "summary": "A map of connected CW complexes inducing isomorphisms on all homotopy groups is a homotopy equivalence."
+  },
+  {
+    "title": "Bott periodicity theorem",
+    "summary": "The stable homotopy groups of the unitary group repeat with period two, and of the orthogonal group with period eight."
+  },
+  {
+    "title": "Hirzebruch signature theorem",
+    "summary": "The signature of a closed oriented smooth manifold is given by its L-genus."
+  },
+  {
+    "title": "Gromov's compactness theorem (geometry)",
+    "name": "Gromov's compactness theorem",
+    "summary": "Manifolds with a lower Ricci bound and bounded diameter form a Gromov–Hausdorff precompact family."
+  },
+  {
+    "title": "Geometrization conjecture",
+    "name": "Geometrization theorem",
+    "summary": "Every closed 3-manifold can be cut into pieces carrying one of eight geometries; proved by Perelman."
+  },
+  {
+    "title": "Thales's theorem",
+    "summary": "An angle inscribed in a semicircle is a right angle."
+  },
+  {
+    "title": "Ceva's theorem",
+    "summary": "A product of ratios decides whether three lines from a triangle's vertices are concurrent."
+  },
+  {
+    "title": "Menelaus's theorem",
+    "summary": "A product of signed ratios decides whether points on the sides of a triangle are collinear."
+  },
+  {
+    "title": "Ptolemy's theorem",
+    "summary": "In a cyclic quadrilateral, the product of the diagonals equals the sum of the products of opposite sides."
+  },
+  {
+    "title": "Morley's trisector theorem",
+    "summary": "Adjacent angle trisectors of any triangle meet in the vertices of an equilateral triangle."
+  },
+  {
+    "title": "Desargues's theorem",
+    "summary": "Two projective triangles are in perspective from a point exactly when they are in perspective from a line."
+  },
+  {
+    "title": "Pappus's hexagon theorem",
+    "summary": "Alternating points on two lines produce three collinear intersection points."
+  },
+  {
+    "title": "Pascal's theorem",
+    "summary": "Opposite sides of a hexagon inscribed in a conic meet in three collinear points."
+  },
+  {
+    "title": "Pick's theorem",
+    "summary": "The area of a simple lattice polygon is determined by its interior and boundary lattice points."
+  },
+  {
+    "title": "Helly's theorem",
+    "summary": "Finitely many convex sets in d dimensions share a point if every d + 1 of them do, given at least d + 1 sets."
+  },
+  {
+    "title": "Carathéodory's theorem (convex hull)",
+    "name": "Carathéodory's theorem on convex hulls",
+    "summary": "A point in a convex hull in d dimensions is a convex combination of at most d + 1 points of the set."
+  },
+  {
+    "title": "Invariance of domain",
+    "summary": "A continuous injective map from an open subset of n-space to n-space is open."
+  },
+  {
+    "title": "Cartan–Hadamard theorem",
+    "summary": "A complete connected manifold of nonpositive sectional curvature has a Euclidean space as its universal cover."
+  },
+  {
+    "title": "Mostow rigidity theorem",
+    "summary": "The geometry of a closed hyperbolic manifold of dimension at least three is determined by its fundamental group."
+  },
+  {
+    "title": "H-cobordism",
+    "name": "H-cobordism theorem",
+    "summary": "A simply connected smooth h-cobordism of dimension at least six is a product."
+  }
+]

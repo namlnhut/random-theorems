@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 720px; padding: 32px 16px; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.25; margin: 0; }
+p { margin: 8px 0; }
+.muted, small { color: var(--muted); }
+header { margin-bottom: 20px; } header p { margin: 2px 0 0; }
+.row, .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.row { justify-content: space-between; font-size: .9rem; }
+
+button, .button, input[type=search] { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; min-height: 42px; max-width: 100%; text-decoration: none; transition: border-color .15s, background-color .15s; }
+button { cursor: pointer; }
+button:hover, .button:hover { border-color: var(--accent); }
+.primary { background: var(--fill); border-color: var(--fill); color: var(--on); font-weight: 600; flex: 1; }
+.primary kbd { font: inherit; font-size: .75rem; border: 1px solid; border-radius: 4px; padding: 0 5px; margin-left: 4px; }
+@media (hover: none) { .primary kbd { display: none; } }
+.link { background: none; border-color: transparent; color: var(--accent); padding: 4px 0; min-height: 36px; font-size: .9rem; }
+.link:hover { border-color: transparent; text-decoration: underline; }
+[aria-pressed=true] { border-color: var(--accent); color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+input[type=checkbox] { accent-color: var(--fill); }
+
+#categories, #tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+#categories button, #tabs button { border-radius: 999px; padding: 3px 11px; min-height: 34px; font-size: .875rem; white-space: nowrap; }
+#categories [aria-pressed=true] { background: var(--fill); border-color: var(--fill); color: var(--on); font-weight: 600; }
+#categories [aria-pressed=true] small { color: inherit; }
+/* On phones the categories take one swipeable row. */
+@media (max-width: 560px) { #categories { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 3px 16px; scrollbar-width: none; } #categories button { flex: none; max-width: none; } }
+
+progress { display: block; width: 100%; height: 4px; margin-top: 6px; border: 0; border-radius: 4px; overflow: hidden; appearance: none; background: var(--line); }
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: var(--fill); }
+progress::-moz-progress-bar { background: var(--fill); }
+
+#card { display: grid; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin: 14px 0; min-height: 220px; }
+#card h2 { font-size: 1.75rem; margin: 4px 0 8px; overflow-wrap: anywhere; }
+#card .actions { margin-top: 16px; }
+
+#library { margin-top: 18px; border-top: 1px solid var(--line); }
+#library:not([open]) { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 10px 0; }
+summary h2 { display: inline; font-size: 1.15rem; margin-right: 6px; }
+#search { width: 100%; margin-bottom: 8px; }
+#list { list-style: none; padding: 0; margin: 0; }
+#list li { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); }
+#list button { border: 0; background: none; min-height: 40px; padding: 4px 0; border-radius: 4px; }
+#list .name { flex: 1; min-width: 0; text-align: left; display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; font-size: .925rem; line-height: 1.3; }
+#list .name:hover, #list [aria-current] { color: var(--accent); }
+#list .mark { width: 40px; color: var(--muted); opacity: .45; }
+#list .mark:hover, #list .mark[aria-pressed=true] { color: var(--accent); opacity: 1; }
+#list .mark[aria-pressed=true] { font-weight: 700; }
+.more { display: flex; gap: 16px; }
+
+footer { margin-top: 16px; font-size: .85rem; display: flex; flex-wrap: wrap; gap: 0 18px; }
+footer p { width: 100%; margin: 4px 0 0; }
+.toast { position: fixed; inset: auto 0 20px; text-align: center; pointer-events: none; }
+.toast span { display: inline-block; background: var(--ink); color: var(--bg); padding: 8px 16px; border-radius: 8px; }
+.fade-enter-active, .fade-leave-active { transition: opacity .14s, transform .14s; }
+.fade-enter-from { opacity: 0; transform: translateY(6px); }
+.fade-leave-to { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

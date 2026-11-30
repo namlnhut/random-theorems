@@ -1,0 +1,248 @@
+[
+  {
+    "title": "Bolzano–Weierstrass theorem",
+    "summary": "Every bounded sequence in Euclidean space has a convergent subsequence."
+  },
+  {
+    "title": "Heine–Borel theorem",
+    "summary": "A subset of Euclidean space is compact exactly when it is closed and bounded."
+  },
+  {
+    "title": "Intermediate value theorem",
+    "summary": "A continuous real function on an interval takes every value between any two of its values."
+  },
+  {
+    "title": "Mean value theorem",
+    "summary": "A differentiable function on an interval somewhere matches its average rate of change."
+  },
+  {
+    "title": "Taylor's theorem",
+    "summary": "A sufficiently differentiable function is approximated near a point by a polynomial, with a controlled remainder."
+  },
+  {
+    "title": "Fundamental theorem of calculus",
+    "summary": "Differentiation and integration are inverse processes."
+  },
+  {
+    "title": "Inverse function theorem",
+    "summary": "A continuously differentiable map with invertible derivative at a point is locally invertible there."
+  },
+  {
+    "title": "Implicit function theorem",
+    "summary": "Under a nondegeneracy condition, an equation locally defines some variables as functions of the others."
+  },
+  {
+    "title": "Arzelà–Ascoli theorem",
+    "summary": "A uniformly bounded, equicontinuous sequence of functions on a compact set has a uniformly convergent subsequence."
+  },
+  {
+    "title": "Stone–Weierstrass theorem",
+    "summary": "A point-separating algebra of real continuous functions containing constants is dense on a compact Hausdorff space."
+  },
+  {
+    "title": "Dominated convergence theorem",
+    "summary": "Limits and integrals may be exchanged when an integrable function dominates an almost everywhere convergent sequence."
+  },
+  {
+    "title": "Monotone convergence theorem",
+    "summary": "Limits and integrals may be exchanged for increasing sequences of nonnegative measurable functions."
+  },
+  {
+    "title": "Fubini's theorem",
+    "summary": "The integral of an integrable function on a product of sigma-finite spaces can be computed iteratively."
+  },
+  {
+    "title": "Radon–Nikodym theorem",
+    "summary": "An absolutely continuous measure has a density, under sigma-finiteness."
+  },
+  {
+    "title": "Hahn–Banach theorem",
+    "summary": "A bounded linear functional on a subspace extends to the whole normed space with the same norm."
+  },
+  {
+    "title": "Open mapping theorem (functional analysis)",
+    "name": "Open mapping theorem",
+    "summary": "A surjective bounded linear operator between Banach spaces is an open map."
+  },
+  {
+    "title": "Banach fixed-point theorem",
+    "summary": "A contraction of a nonempty complete metric space has exactly one fixed point."
+  },
+  {
+    "title": "Riesz representation theorem",
+    "summary": "Every bounded linear functional on a Hilbert space is the inner product with a unique vector."
+  },
+  {
+    "title": "Cauchy's integral theorem",
+    "summary": "A holomorphic function on a simply connected domain integrates to zero around every closed curve."
+  },
+  {
+    "title": "Residue theorem",
+    "summary": "A contour integral of a meromorphic function is determined by the residues it encloses."
+  },
+  {
+    "title": "Stokes' theorem",
+    "summary": "The circulation of a vector field around a surface's boundary equals the flux of its curl through the surface."
+  },
+  {
+    "title": "Divergence theorem",
+    "summary": "The outward flux through a closed surface equals the integral of the divergence inside."
+  },
+  {
+    "title": "Green's theorem",
+    "summary": "A line integral around a plane region equals a double integral over its interior."
+  },
+  {
+    "title": "Rolle's theorem",
+    "summary": "A differentiable function with equal endpoint values has a stationary point between them."
+  },
+  {
+    "title": "Cauchy's integral formula",
+    "summary": "A holomorphic function's values inside a disk are determined by its values on the boundary."
+  },
+  {
+    "title": "Liouville's theorem (complex analysis)",
+    "name": "Liouville's theorem",
+    "summary": "Every bounded entire function is constant."
+  },
+  {
+    "title": "Picard theorem",
+    "summary": "A nonconstant entire function omits at most one complex value."
+  },
+  {
+    "title": "Riemann mapping theorem",
+    "summary": "A nonempty simply connected proper open subset of the plane is conformally equivalent to the disk."
+  },
+  {
+    "title": "Identity theorem",
+    "summary": "Holomorphic functions on a domain that agree on a set with a limit point there are equal."
+  },
+  {
+    "title": "Maximum modulus principle",
+    "summary": "A nonconstant holomorphic function on a domain has no local maximum in modulus."
+  },
+  {
+    "title": "Uniform boundedness principle",
+    "summary": "A pointwise bounded family of bounded operators on a Banach space is uniformly bounded."
+  },
+  {
+    "title": "Closed graph theorem",
+    "summary": "A linear map between Banach spaces is bounded exactly when its graph is closed."
+  },
+  {
+    "title": "Fatou's lemma",
+    "summary": "The integral of a lower limit of nonnegative functions is at most the lower limit of the integrals."
+  },
+  {
+    "title": "Plancherel theorem",
+    "summary": "The suitably normalized Fourier transform preserves the L2 norm."
+  },
+  {
+    "title": "Parseval's identity",
+    "summary": "The squared norm of a vector is the sum of its squared coefficients in an orthonormal basis."
+  },
+  {
+    "title": "Picard–Lindelöf theorem",
+    "summary": "A Lipschitz condition gives an ordinary differential equation a unique local solution."
+  },
+  {
+    "title": "Peano existence theorem",
+    "summary": "An ordinary differential equation with continuous right-hand side has a local solution."
+  },
+  {
+    "title": "Poincaré–Bendixson theorem",
+    "summary": "A compact limit set of a planar flow, with no equilibria, is a periodic orbit."
+  },
+  {
+    "title": "Fenchel–Moreau theorem",
+    "summary": "A proper function equals its double Legendre–Fenchel transform exactly when it is convex and lower semicontinuous."
+  },
+  {
+    "title": "Schwartz kernel theorem",
+    "summary": "Continuous linear maps from test functions to distributions are given by distribution kernels."
+  },
+  {
+    "title": "Markov–Kakutani fixed-point theorem",
+    "summary": "A commuting family of continuous affine self-maps of a compact convex set has a common fixed point."
+  },
+  {
+    "title": "Krein–Milman theorem",
+    "summary": "A compact convex set in a Hausdorff locally convex space is the closed convex hull of its extreme points."
+  },
+  {
+    "title": "Riemann–Lebesgue lemma",
+    "summary": "The Fourier transform of an integrable function vanishes at infinity."
+  },
+  {
+    "title": "Cauchy–Hadamard theorem",
+    "summary": "The radius of convergence of a power series is determined by the growth of its coefficients."
+  },
+  {
+    "title": "Rouché's theorem",
+    "summary": "A perturbation smaller than a holomorphic function on a contour does not change its number of zeros inside."
+  },
+  {
+    "title": "Carathéodory's extension theorem",
+    "summary": "A premeasure on a ring of sets extends to a measure on the generated sigma-algebra."
+  },
+  {
+    "title": "Extreme value theorem",
+    "summary": "A continuous real function on a closed bounded interval attains a maximum and a minimum."
+  },
+  {
+    "title": "Darboux's theorem (analysis)",
+    "summary": "Every derivative on an interval has the intermediate value property."
+  },
+  {
+    "title": "L'Hôpital's rule",
+    "summary": "Under suitable conditions, an indeterminate limit of a quotient equals the limit of the quotient of derivatives."
+  },
+  {
+    "title": "Squeeze theorem",
+    "summary": "A function trapped between two functions with the same limit shares that limit."
+  },
+  {
+    "title": "Riemann series theorem",
+    "summary": "A conditionally convergent real series can be rearranged to converge to any real number or to diverge."
+  },
+  {
+    "title": "Dini's theorem",
+    "summary": "A monotone sequence of continuous functions converging pointwise to a continuous limit on a compact space converges uniformly."
+  },
+  {
+    "title": "Egorov's theorem",
+    "summary": "On a finite measure space, almost everywhere convergence is uniform outside a set of arbitrarily small measure."
+  },
+  {
+    "title": "Lusin's theorem",
+    "summary": "A measurable function on an interval is continuous when restricted to a compact set of nearly full measure."
+  },
+  {
+    "title": "Lebesgue differentiation theorem",
+    "summary": "Averages of a locally integrable function over shrinking balls converge to it almost everywhere."
+  },
+  {
+    "title": "Morera's theorem",
+    "summary": "A continuous complex function integrating to zero around closed curves in a domain is holomorphic."
+  },
+  {
+    "title": "Montel's theorem",
+    "summary": "A uniformly bounded family of holomorphic functions on an open set is normal."
+  },
+  {
+    "title": "Schwarz lemma",
+    "summary": "A holomorphic self-map of the unit disk fixing zero does not increase distance from zero."
+  },
+  {
+    "title": "Weierstrass factorization theorem",
+    "summary": "Every entire function that is not identically zero is a product built from its zeros and a nonvanishing factor."
+  },
+  {
+    "title": "Banach–Alaoglu theorem",
+    "summary": "The closed unit ball of a dual normed space is weak-star compact."
+  },
+  {
+    "title": "Lax–Milgram theorem",
+    "summary": "A bounded coercive bilinear form on a Hilbert space represents every bounded linear functional uniquely."
+  }
+]

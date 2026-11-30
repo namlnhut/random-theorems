@@ -1,0 +1,33 @@
+{
+  "name": "Theorem Draw",
+  "tagline": "Draw a theorem. Then go and study it.",
+  "wikiBase": "https://en.wikipedia.org/wiki/",
+  "librarySize": 5,
+  "recentSize": 20,
+  "categories": [
+    {
+      "id": "algebra",
+      "name": "Algebra"
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis"
+    },
+    {
+      "id": "geometry-topology",
+      "name": "Geometry & Topology"
+    },
+    {
+      "id": "number-theory",
+      "name": "Number Theory"
+    },
+    {
+      "id": "probability-statistics",
+      "name": "Probability & Statistics"
+    },
+    {
+      "id": "logic-discrete-math",
+      "name": "Logic & Discrete Math"
+    }
+  ]
+}

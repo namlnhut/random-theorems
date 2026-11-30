@@ -1,0 +1,171 @@
+[
+  {
+    "title": "Gödel's incompleteness theorems",
+    "summary": "A consistent, effectively axiomatized theory with enough arithmetic is incomplete and cannot prove its own consistency."
+  },
+  {
+    "title": "Gödel's completeness theorem",
+    "summary": "A first-order statement that holds in every model of a theory is provable from it."
+  },
+  {
+    "title": "Compactness theorem",
+    "summary": "A first-order theory has a model exactly when each of its finite subsets does."
+  },
+  {
+    "title": "Löwenheim–Skolem theorem",
+    "summary": "A countable first-order theory with an infinite model has models of every infinite cardinality."
+  },
+  {
+    "title": "Cantor's theorem",
+    "summary": "Every set is strictly smaller than its power set."
+  },
+  {
+    "title": "Schröder–Bernstein theorem",
+    "summary": "If two sets inject into each other, there is a bijection between them."
+  },
+  {
+    "title": "Zorn's lemma",
+    "summary": "A partially ordered set in which every chain has an upper bound has a maximal element."
+  },
+  {
+    "title": "Well-ordering theorem",
+    "summary": "Assuming the axiom of choice, every set can be well-ordered."
+  },
+  {
+    "title": "Tarski's undefinability theorem",
+    "summary": "Arithmetical truth cannot be defined within arithmetic."
+  },
+  {
+    "title": "Rice's theorem",
+    "summary": "Every nontrivial semantic property of programs is undecidable."
+  },
+  {
+    "title": "Cook–Levin theorem",
+    "summary": "Boolean satisfiability is NP-complete."
+  },
+  {
+    "title": "Ramsey's theorem",
+    "summary": "Every sufficiently large edge-colored complete graph contains a large one-color complete subgraph."
+  },
+  {
+    "title": "Four color theorem",
+    "summary": "Every planar map can be colored with four colors so that neighboring regions differ."
+  },
+  {
+    "title": "Kuratowski's theorem",
+    "summary": "A finite graph is planar exactly when it contains no subdivision of K5 or K3,3."
+  },
+  {
+    "title": "Hall's marriage theorem",
+    "summary": "A finite bipartite graph has a matching covering one side exactly when every subset has enough neighbors."
+  },
+  {
+    "title": "Max-flow min-cut theorem",
+    "summary": "The maximum flow through a network equals the capacity of its smallest cut."
+  },
+  {
+    "title": "Turán's theorem",
+    "summary": "Among graphs with no complete subgraph of a given size, the balanced multipartite graph has the most edges."
+  },
+  {
+    "title": "Dilworth's theorem",
+    "summary": "In a finite poset, the largest antichain has the size of the smallest partition into chains."
+  },
+  {
+    "title": "Sperner's theorem",
+    "summary": "The largest family of subsets of an n-set with none containing another has size n choose ⌊n/2⌋."
+  },
+  {
+    "title": "Pigeonhole principle",
+    "summary": "If more items than containers are distributed, some container holds at least two items."
+  },
+  {
+    "title": "Menger's theorem",
+    "summary": "The smallest vertex cut between nonadjacent vertices equals the largest number of internally disjoint paths."
+  },
+  {
+    "title": "Euler's polyhedron formula",
+    "summary": "For a convex polyhedron, vertices minus edges plus faces equals two."
+  },
+  {
+    "title": "Möbius inversion formula",
+    "summary": "A function defined by summing another over divisors can be inverted using the Möbius function."
+  },
+  {
+    "title": "Goodstein's theorem",
+    "summary": "Every Goodstein sequence reaches zero, though Peano arithmetic cannot prove it."
+  },
+  {
+    "title": "Paris–Harrington theorem",
+    "summary": "A strengthened finite Ramsey theorem is true but unprovable in Peano arithmetic."
+  },
+  {
+    "title": "Khinchin's constant",
+    "name": "Khinchin's theorem on continued fractions",
+    "summary": "For almost all real numbers, the geometric mean of continued fraction terms tends to the same constant."
+  },
+  {
+    "title": "Cantor's diagonal argument",
+    "name": "Uncountability of the real numbers",
+    "summary": "The real numbers cannot be listed in a sequence."
+  },
+  {
+    "title": "König's lemma",
+    "summary": "Every infinite, finitely branching tree has an infinite path."
+  },
+  {
+    "title": "Deduction theorem",
+    "summary": "If a statement follows from an assumption, the corresponding implication is provable without it."
+  },
+  {
+    "title": "Craig interpolation",
+    "name": "Craig's interpolation theorem",
+    "summary": "If one formula implies another, an intermediate formula uses only their shared nonlogical vocabulary."
+  },
+  {
+    "title": "Łoś's theorem",
+    "summary": "A first-order formula holds in an ultraproduct exactly when it holds in almost every factor."
+  },
+  {
+    "title": "Lindström's theorem",
+    "summary": "First-order logic is the strongest logic with both countable compactness and the downward Löwenheim–Skolem property."
+  },
+  {
+    "title": "Morley's categoricity theorem",
+    "summary": "A countable theory with one model up to isomorphism in some uncountable size has one in every uncountable size."
+  },
+  {
+    "title": "Savitch's theorem",
+    "summary": "Nondeterministic space can be simulated deterministically in quadratically more space, above logarithmic space."
+  },
+  {
+    "title": "Immerman–Szelepcsényi theorem",
+    "summary": "Nondeterministic space classes are closed under complement, above logarithmic space."
+  },
+  {
+    "title": "Kőnig's theorem (graph theory)",
+    "name": "Kőnig's theorem",
+    "summary": "In a finite bipartite graph, the maximum matching and minimum vertex cover have the same size."
+  },
+  {
+    "title": "Tutte's theorem on perfect matchings",
+    "summary": "A finite graph has a perfect matching exactly when removing any vertex set leaves no more odd components than its size."
+  },
+  {
+    "title": "Hamiltonian path",
+    "name": "Dirac's theorem on Hamiltonian cycles",
+    "summary": "A graph on n vertices, n at least 3, with every degree at least n/2 has a Hamiltonian cycle."
+  },
+  {
+    "title": "Kirchhoff's theorem",
+    "summary": "The number of spanning trees of a graph is a cofactor of its Laplacian matrix."
+  },
+  {
+    "title": "Robertson–Seymour theorem",
+    "summary": "In every infinite sequence of finite graphs, some graph is a minor of a later one."
+  },
+  {
+    "title": "Erdős–Ko–Rado theorem",
+    "summary": "If n is at least 2k, an intersecting family of k-subsets of an n-set has at most (n − 1) choose (k − 1) members."
+  }
+]

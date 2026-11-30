@@ -1,0 +1,3 @@
+/* Colors. Line 1: light mode. Line 2: dark mode. */
+:root { color-scheme: light dark; --bg: #f3f8ff; --card: #fff; --ink: #14263d; --muted: #52647a; --line: #cddff3; --accent: #0b63c5; --fill: #1e90ff; --on: #04172e; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0c1726; --card: #132238; --ink: #e6effa; --muted: #9db2ca; --line: #294160; --accent: #5cb0ff; } }

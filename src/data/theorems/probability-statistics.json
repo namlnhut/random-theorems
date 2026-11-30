@@ -1,0 +1,170 @@
+[
+  {
+    "title": "Law of large numbers",
+    "summary": "Averages of independent, identically distributed variables with finite mean converge to that mean."
+  },
+  {
+    "title": "Central limit theorem",
+    "summary": "Normalized sums of independent, identically distributed variables with finite variance approach a normal distribution."
+  },
+  {
+    "title": "Bayes' theorem",
+    "summary": "A conditional probability can be reversed using prior probabilities."
+  },
+  {
+    "title": "Borel–Cantelli lemma",
+    "summary": "If the probabilities of events have a finite sum, almost surely only finitely many occur."
+  },
+  {
+    "title": "Kolmogorov's zero–one law",
+    "summary": "A tail event of independent variables has probability zero or one."
+  },
+  {
+    "title": "Markov's inequality",
+    "summary": "A nonnegative variable exceeds a level with probability at most its mean divided by that level."
+  },
+  {
+    "title": "Chebyshev's inequality",
+    "summary": "Variance bounds the probability that a variable lies far from its mean."
+  },
+  {
+    "title": "Jensen's inequality",
+    "summary": "A convex function of an average is at most the average of the function."
+  },
+  {
+    "title": "Optional stopping theorem",
+    "summary": "Under suitable conditions, a martingale's expected value at a stopping time equals its initial expectation."
+  },
+  {
+    "title": "Doob's martingale convergence theorems",
+    "summary": "A martingale bounded in L1 converges almost surely."
+  },
+  {
+    "title": "Donsker's theorem",
+    "summary": "Rescaled random walks converge in distribution to Brownian motion."
+  },
+  {
+    "title": "Girsanov theorem",
+    "summary": "A suitable change of measure alters the drift of a Brownian motion."
+  },
+  {
+    "title": "Itô's lemma",
+    "summary": "The chain rule for stochastic processes has an extra second-order term."
+  },
+  {
+    "title": "Berry–Esseen theorem",
+    "summary": "A bounded third moment gives a rate of convergence in the central limit theorem."
+  },
+  {
+    "title": "Glivenko–Cantelli theorem",
+    "summary": "The empirical distribution function converges uniformly to the true one, almost surely."
+  },
+  {
+    "title": "Gauss–Markov theorem",
+    "summary": "Ordinary least squares is the best linear unbiased estimator under standard error assumptions."
+  },
+  {
+    "title": "Rao–Blackwell theorem",
+    "summary": "Conditioning an estimator on a sufficient statistic never increases its mean squared error."
+  },
+  {
+    "title": "Neyman–Pearson lemma",
+    "summary": "The likelihood ratio test is most powerful for testing two simple hypotheses."
+  },
+  {
+    "title": "Slutsky's theorem",
+    "summary": "Sums and products behave well when one sequence converges in distribution and the other to a constant."
+  },
+  {
+    "title": "De Finetti's theorem",
+    "summary": "An infinite exchangeable binary sequence is a mixture of independent, identically distributed sequences."
+  },
+  {
+    "title": "Lévy's continuity theorem",
+    "summary": "Convergence in distribution corresponds to convergence of characteristic functions to one continuous at zero."
+  },
+  {
+    "title": "Cramér–Rao bound",
+    "summary": "Under regularity conditions, an unbiased estimator's variance is at least the inverse Fisher information."
+  },
+  {
+    "title": "Noisy-channel coding theorem",
+    "summary": "Reliable communication is possible at every rate below the channel capacity."
+  },
+  {
+    "title": "Hölder's inequality",
+    "summary": "The L1 norm of a product is at most the product of norms with conjugate exponents."
+  },
+  {
+    "title": "Minkowski inequality",
+    "summary": "The triangle inequality holds in Lp for p at least 1."
+  },
+  {
+    "title": "Cauchy–Schwarz inequality",
+    "summary": "An inner product is at most the product of the norms in absolute value."
+  },
+  {
+    "title": "Kolmogorov extension theorem",
+    "summary": "A consistent family of finite-dimensional distributions on real spaces defines a stochastic process."
+  },
+  {
+    "title": "Kolmogorov's inequality",
+    "summary": "The largest partial sum of independent mean-zero variables is controlled by the total variance."
+  },
+  {
+    "title": "Kolmogorov's three-series theorem",
+    "summary": "Three series conditions decide whether a series of independent variables converges almost surely."
+  },
+  {
+    "title": "Law of the iterated logarithm",
+    "summary": "The size of fluctuations of a random walk with finite variance is known precisely, almost surely."
+  },
+  {
+    "title": "Law of total probability",
+    "summary": "A probability is the weighted average of its conditional probabilities over a partition."
+  },
+  {
+    "title": "Law of total expectation",
+    "summary": "The expected value of a conditional expectation is the original expected value."
+  },
+  {
+    "title": "Law of total variance",
+    "summary": "Variance splits into the mean conditional variance and the variance of the conditional mean."
+  },
+  {
+    "title": "Hoeffding's inequality",
+    "summary": "Sums of independent bounded variables deviate from their mean with exponentially small probability."
+  },
+  {
+    "title": "Azuma's inequality",
+    "summary": "A martingale with bounded increments has exponentially small probability of large deviations."
+  },
+  {
+    "title": "Chernoff bound",
+    "summary": "Exponential moments bound the tail probability of a random variable."
+  },
+  {
+    "title": "Doob decomposition theorem",
+    "summary": "An adapted integrable process is uniquely a martingale plus a predictable process started at zero."
+  },
+  {
+    "title": "Wald's equation",
+    "summary": "Under suitable conditions, a randomly stopped sum has mean equal to mean count times mean term."
+  },
+  {
+    "title": "Continuous mapping theorem",
+    "summary": "Continuous functions preserve convergence in distribution, in probability and almost surely."
+  },
+  {
+    "title": "Skorokhod's representation theorem",
+    "summary": "Weak convergence to a law on a separable space can be realized as almost sure convergence."
+  },
+  {
+    "title": "Lehmann–Scheffé theorem",
+    "summary": "An unbiased estimator that depends only on a complete sufficient statistic is the best unbiased estimator."
+  },
+  {
+    "title": "Basu's theorem",
+    "summary": "A boundedly complete sufficient statistic is independent of every ancillary statistic."
+  }
+]
