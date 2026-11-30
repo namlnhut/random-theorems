@@ -49,3 +49,7 @@ tests/                  tests for the database tool
 Each push to `main` is checked, then published.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to add or edit theorems.
+
+## Update
+
+1. Fix something.
